@@ -1,0 +1,16 @@
+services:
+  blackjack-c:
+    build: ./blackjack-c-service
+    image: blackjack-c:latest
+    container_name: blackjack-c
+    ports:
+      - "8081:8081"
+
+  blackjack-java:
+    build: ./blackjack-java-service
+    image: blackjack-java:latest
+    container_name: blackjack-java
+    depends_on:
+      - blackjack-c
+    ports:
+      - "8080:8080"
