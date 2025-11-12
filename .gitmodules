@@ -1,0 +1,6 @@
+[submodule "blackjack-c-service"]
+	path = blackjack-c-service
+	url = https://github.com/rivera-camilo08/blackjack-c-service.git
+[submodule "blackjack-java-service"]
+	path = blackjack-java-service
+	url = https://github.com/rivera-camilo08/blackjack-java-service.git
